@@ -1,0 +1,6 @@
+C:\Users\farde\Desktop\c#\artifacts\publish\win-x64-Release\DesktopPet.WinForms.pdb
+C:\Users\farde\Desktop\c#\artifacts\publish\win-x64-Release\DesktopPet.Core.pdb
+C:\Users\farde\Desktop\c#\artifacts\publish\win-x64-Release\DesktopPet.Application.pdb
+C:\Users\farde\Desktop\c#\artifacts\publish\win-x64-Release\DesktopPet.Infrastructure.pdb
+C:\Users\farde\Desktop\c#\artifacts\publish\win-x64-Release\DesktopPet.Presentation.Abstractions.pdb
+C:\Users\farde\Desktop\c#\artifacts\publish\win-x64-Release\DesktopPet.WinForms.exe

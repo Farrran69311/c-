@@ -1,0 +1,165 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "DesktopPet.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "DesktopPet.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/DesktopPet.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DesktopPet.Application.dll": {}
+        }
+      },
+      "DesktopPet.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/DesktopPet.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DesktopPet.Core.dll": {}
+        }
+      },
+      "DesktopPet.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "DesktopPet.Application": "1.0.0",
+          "DesktopPet.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/DesktopPet.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DesktopPet.Infrastructure.dll": {}
+        }
+      },
+      "DesktopPet.Presentation.Abstractions/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "DesktopPet.Application": "1.0.0",
+          "DesktopPet.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/DesktopPet.Presentation.Abstractions.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DesktopPet.Presentation.Abstractions.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DesktopPet.Application/1.0.0": {
+      "type": "project",
+      "path": "../DesktopPet.Application/DesktopPet.Application.csproj",
+      "msbuildProject": "../DesktopPet.Application/DesktopPet.Application.csproj"
+    },
+    "DesktopPet.Core/1.0.0": {
+      "type": "project",
+      "path": "../DesktopPet.Core/DesktopPet.Core.csproj",
+      "msbuildProject": "../DesktopPet.Core/DesktopPet.Core.csproj"
+    },
+    "DesktopPet.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../DesktopPet.Infrastructure/DesktopPet.Infrastructure.csproj",
+      "msbuildProject": "../DesktopPet.Infrastructure/DesktopPet.Infrastructure.csproj"
+    },
+    "DesktopPet.Presentation.Abstractions/1.0.0": {
+      "type": "project",
+      "path": "../DesktopPet.Presentation.Abstractions/DesktopPet.Presentation.Abstractions.csproj",
+      "msbuildProject": "../DesktopPet.Presentation.Abstractions/DesktopPet.Presentation.Abstractions.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "DesktopPet.Application >= 1.0.0",
+      "DesktopPet.Core >= 1.0.0",
+      "DesktopPet.Infrastructure >= 1.0.0",
+      "DesktopPet.Presentation.Abstractions >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\farde\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.WinForms\\DesktopPet.WinForms.csproj",
+      "projectName": "DesktopPet.WinForms",
+      "projectPath": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.WinForms\\DesktopPet.WinForms.csproj",
+      "packagesPath": "C:\\Users\\farde\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.WinForms\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\farde\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Application\\DesktopPet.Application.csproj": {
+              "projectPath": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Application\\DesktopPet.Application.csproj"
+            },
+            "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Core\\DesktopPet.Core.csproj": {
+              "projectPath": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Core\\DesktopPet.Core.csproj"
+            },
+            "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Infrastructure\\DesktopPet.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Infrastructure\\DesktopPet.Infrastructure.csproj"
+            },
+            "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Presentation.Abstractions\\DesktopPet.Presentation.Abstractions.csproj": {
+              "projectPath": "C:\\Users\\farde\\Desktop\\c#\\DesktopPet.Presentation.Abstractions\\DesktopPet.Presentation.Abstractions.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.420/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

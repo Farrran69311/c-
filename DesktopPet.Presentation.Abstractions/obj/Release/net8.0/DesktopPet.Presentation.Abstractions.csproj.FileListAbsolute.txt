@@ -1,0 +1,17 @@
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Presentation.Abstractions.deps.json
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Presentation.Abstractions.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Presentation.Abstractions.pdb
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Application.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Core.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Core.pdb
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\bin\Release\net8.0\DesktopPet.Application.pdb
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.csproj.AssemblyReference.cache
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.AssemblyInfoInputs.cache
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.AssemblyInfo.cs
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopP.42F1793A.Up2Date
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\refint\DesktopPet.Presentation.Abstractions.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\DesktopPet.Presentation.Abstractions.pdb
+C:\Users\farde\Desktop\c#\DesktopPet.Presentation.Abstractions\obj\Release\net8.0\ref\DesktopPet.Presentation.Abstractions.dll

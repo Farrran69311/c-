@@ -1,0 +1,11 @@
+C:\Users\farde\Desktop\c#\DesktopPet.Core\bin\Release\net8.0\DesktopPet.Core.deps.json
+C:\Users\farde\Desktop\c#\DesktopPet.Core\bin\Release\net8.0\DesktopPet.Core.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Core\bin\Release\net8.0\DesktopPet.Core.pdb
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\DesktopPet.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\DesktopPet.Core.AssemblyInfoInputs.cache
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\DesktopPet.Core.AssemblyInfo.cs
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\DesktopPet.Core.csproj.CoreCompileInputs.cache
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\DesktopPet.Core.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\refint\DesktopPet.Core.dll
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\DesktopPet.Core.pdb
+C:\Users\farde\Desktop\c#\DesktopPet.Core\obj\Release\net8.0\ref\DesktopPet.Core.dll
