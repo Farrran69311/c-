@@ -1,0 +1,35 @@
+using DesktopPet.Core.Enums;
+
+namespace DesktopPet.Application.Models;
+
+public sealed record PetDashboardState(
+    string ActiveSlotId,
+    string SlotName,
+    string SlotAccentHex,
+    string Name,
+    string SpeciesTitle,
+    PetMood Mood,
+    PetStage Stage,
+    string MoodLabel,
+    string StageLabel,
+    string Tagline,
+    string StatusHeadline,
+    string AmbientHint,
+    string AccentHex,
+    int Coins,
+    int Gems,
+    int StreakDays,
+    double Growth,
+    double StageProgress,
+    string CurrentTheme,
+    string LastStoryBeat,
+    DateTimeOffset LastUpdatedLocal,
+    IReadOnlyList<string> DailyFocus,
+    IReadOnlyList<PetStatViewModel> Stats,
+    IReadOnlyList<PetActionViewModel> Actions,
+    IReadOnlyList<InventoryItemViewModel> Inventory,
+    IReadOnlyList<ShopItemViewModel> ShopItems,
+    IReadOnlyList<TaskCardViewModel> Tasks,
+    IReadOnlyList<EventLogViewModel> Events,
+    IReadOnlyList<MiniGameSummaryViewModel> MiniGames,
+    IReadOnlyList<SaveSlotViewModel> SaveSlots);

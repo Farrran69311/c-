@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DesktopPet.Core\DesktopPet.Core.csproj" />
+    <ProjectReference Include="..\DesktopPet.Application\DesktopPet.Application.csproj" />
+    <ProjectReference Include="..\DesktopPet.Infrastructure\DesktopPet.Infrastructure.csproj" />
+    <ProjectReference Include="..\DesktopPet.Presentation.Abstractions\DesktopPet.Presentation.Abstractions.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

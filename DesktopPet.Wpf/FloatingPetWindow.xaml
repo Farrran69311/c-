@@ -1,0 +1,128 @@
+<Window x:Class="DesktopPet.Wpf.FloatingPetWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:DesktopPet.Wpf.Controls"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        Topmost="True"
+        Width="286"
+        Height="386"
+        ResizeMode="NoResize">
+    <Border Background="#00FFFFFF">
+        <Grid>
+            <Ellipse Width="212"
+                     Height="54"
+                     Fill="#28F6B94C"
+                     HorizontalAlignment="Center"
+                     VerticalAlignment="Top"
+                     Margin="0,24,0,0" />
+            <Border x:Name="Shell"
+                    Width="264"
+                    Height="354"
+                    CornerRadius="34"
+                    Padding="16,14,16,20"
+                    Background="#FCFFF9F4"
+                    BorderBrush="#FFF1B783"
+                    BorderThickness="1.8"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="38" ShadowDepth="14" Opacity="0.34" Color="#7A665C" />
+                </Border.Effect>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Margin="0,6,0,0">
+                        <TextBlock x:Name="NameText"
+                                   Text="桌宠初始化中"
+                                   FontSize="19"
+                                   FontWeight="Bold"
+                                   HorizontalAlignment="Center"
+                                   Foreground="#FF202A39" />
+
+                        <TextBlock x:Name="MoodTagText"
+                                   Margin="0,4,0,0"
+                                   HorizontalAlignment="Center"
+                                   FontSize="12.5"
+                                   FontWeight="SemiBold"
+                                   Foreground="#FF187E75"
+                                   Text="桌宠在线" />
+                    </StackPanel>
+
+                    <controls:FloatingPetControl x:Name="PetVisual"
+                                                 Grid.Row="1"
+                                                 HorizontalAlignment="Center"
+                                                 VerticalAlignment="Center"
+                                                 Margin="0,8,0,8" />
+
+                    <StackPanel Grid.Row="2"
+                                Margin="8,0,8,0">
+                        <Border Margin="6,0,6,8"
+                                Padding="10,8"
+                                CornerRadius="14"
+                                Background="#FFFFF7EF"
+                                BorderBrush="#FFF1B783"
+                                BorderThickness="1.2">
+                            <TextBlock x:Name="ActionHintText"
+                                       Text="双击打开面板 · 右键更多操作"
+                                       TextAlignment="Center"
+                                       FontSize="11.5"
+                                       FontWeight="SemiBold"
+                                       Foreground="#FF8B5A32" />
+                        </Border>
+
+                        <TextBlock x:Name="HintText"
+                                   Margin="10,0,10,10"
+                                   TextWrapping="Wrap"
+                                   TextAlignment="Center"
+                                   FontSize="12.5"
+                                   FontWeight="SemiBold"
+                                   Foreground="#FF4F596E"
+                                   MinHeight="52"
+                                   Text="正在同步桌宠状态..." />
+
+                        <Border Margin="40,0,40,10"
+                                Padding="8,5"
+                                CornerRadius="12"
+                                HorizontalAlignment="Center"
+                                Background="#FFF3FFFD"
+                                BorderBrush="#FF9CD9CF"
+                                BorderThickness="1.1">
+                            <TextBlock x:Name="RightClickHintText"
+                                       Text="右键呼出菜单"
+                                       FontSize="11"
+                                       FontWeight="Bold"
+                                       Foreground="#FF187E75" />
+                        </Border>
+
+                        <UniformGrid Columns="2"
+                                     Margin="16,0,16,4">
+                            <Button x:Name="QuickFeedButton"
+                                    Content="喂零食"
+                                    Margin="0,0,8,0"
+                                    Padding="12,6"
+                                    FontSize="11"
+                                    FontWeight="SemiBold"
+                                    Background="#FFFFF2E9"
+                                    BorderBrush="#FFF0D9C8" />
+                            <Button x:Name="QuickOpenButton"
+                                    Content="打开面板"
+                                    Margin="8,0,0,0"
+                                    Padding="12,6"
+                                    FontSize="11"
+                                    FontWeight="SemiBold"
+                                    Background="#FFF0FBF8"
+                                    BorderBrush="#FFD4EAE6" />
+                        </UniformGrid>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Grid>
+    </Border>
+</Window>
